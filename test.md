@@ -13,7 +13,7 @@
 
 > 引用
 
-[いわきコンピューターカレッジ](https://www.jreast.co.jp/estation/stations/913.html)
+[いわきコンピュータ・カレッジ](https://www.jreast.co.jp/estation/stations/913.html)
 
 ***
 
@@ -60,3 +60,4 @@ flowchart LR
       画面 --> 学生:成績一覧を表示する
 ```
  
+ 20261117 ファイル更新
