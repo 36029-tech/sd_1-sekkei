@@ -1,7 +1,7 @@
 #  私が好きなアプリの取扱説明書
 
 ## タイトル
-### YouTube 
+### Shozoken 
 
 ## YouTubeの基本操作
 
